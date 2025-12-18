@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="multiplicacion.png" type="image/x-icon">
+    
+    
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Butterfly+Kids&family=Dancing+Script:wght@600&family=Jost:ital,wght@0,100..900;1,100..900&family=Playwrite+NO:wght@100..400&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+  
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#000dff">
+
+  <title>Multi tablas</title>
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Butterfly+Kids&family=Dancing+Script:wght@600&family=Jost:ital,wght@0,100..900;1,100..900&family=Playwrite+NO:wght@100..400&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+
+body{
+  background: linear-gradient(45deg, #03eaee, #000dff);
+  color: white;
+  text-align: center;
+  font-family:"Shantell Sans", cursive; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin: 2rem;
+  margin-bottom: 4rem;
+}
+
+#tablas{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  flex-wrap: wrap;
+  font-weight: 800;
+  gap: 10px;
+  color: black;
+  margin-top: 20px;
+  background-color: white;
+  padding: 3rem;
+  border-radius: 15px;
+  margin-bottom: 3rem;
+  box-shadow: 0 0 10px white;
+}
+
+button{
+
+  background: linear-gradient(45deg, #1c9799, #07f72f);
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family:"Shantell Sans", cursive; 
+  font-weight: 700;
+  transition: .2s;
+  box-shadow: 0 7px 0px  #0ae02d;
+  margin: .5rem;
+
+}
+
+button:active{
+  
+  color: white;
+  transition: .1s;
+  transform: scale(1.2);
+  transform: translateY(6px);
+  box-shadow: 0 0 0px  #00ff2a;
+}
+
+img{
+  width: 200px;
+  margin-top: 10px;
+}
+
+input{
+  width: 50px;
+  text-align: center;
+  font-size: 16px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 700;
+  border-radius: 5px;
+  border: solid 2px black;
+  padding: 5px;
+  margin-left: 10px;
+}
+
+input:focus{
+  outline: 2px solid #00ff2a;
+  box-shadow: 0 0 7px #06e2e6;
+}
+
+
+
+.verificar{
+
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(255, 255, 255);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(6, 233, 203, 0.911);
+    height: 200px;
+    display: none;
+    width: 200px;
+    z-index: 1000;
+    animation: aparecer .7s ease-in-out;
+    
+}
+
+
+.verificar-aciertos{
+
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(255, 255, 255);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(6, 233, 203, 0.911);
+    height: 200px;
+    display: none;
+    width: 200px;
+    z-index: 1000;
+    animation: aparecer .7s ease-in-out;
+    
+}
+
+
+#verificacion{
+    width: 100px;
+    margin-top: 10px;
+}
+
+#tituloverificacion{
+    color: black;
+}
+
+
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        
+    }
+    to {
+        opacity: 1;
+        
+    }
+}
+
+
+</style>
+
+
+
+</head>
+
+
+
+
+
+<body>
+    
+
+    <div id="verificar-aciertos" class="verificar-aciertos">
+   
+        <h2 id="tituloverificacion">Wow, es correcto!</h2>
+        <img id="verificacion" src="fiesta.gif" alt="">
+
+    </div>
+
+    <div id="verificar-fallos" class="verificar">
+   
+        <h2 id="tituloverificacion">Oh, parece que hay un error</h2>
+        <img id="verificacion" src="triste.gif" alt="">
+
+    </div>
+
+<h1>Tabla del 3</h1><br>
+
+
+
+<div id="tablas">
+
+<img src="multiplicacion.png" alt="">
+
+<h3>Escriba el resultado <br> en los cuadros</h3>
+
+<div>
+3 x 1 = <input type="number" id="respuesta1"><br><br>
+</div>
+
+<div>
+3 x 2 = <input type="number" id="respuesta2"><br><br>
+</div>
+
+<div>
+3 x 3 = <input type="number" id="respuesta3"><br><br>
+</div>
+
+<div>
+3 x 4 = <input type="number" id="respuesta4"><br><br>
+</div>
+
+<div>
+3 x 5 = <input type="number" id="respuesta5"><br><br>
+</div>
+
+<div>
+3 x 6 = <input type="number" id="respuesta6"><br><br>
+</div>
+
+<div>
+3 x 7 = <input type="number" id="respuesta7"><br><br>
+</div>
+
+<div>
+3 x 8 = <input type="number" id="respuesta8"><br><br>
+</div>
+
+<div>
+3 x 9 = <input type="number" id="respuesta9"><br><br>
+</div>
+
+<div>
+3 x 10 = <input type="number" id="respuesta10"><br><br>
+</div>
+
+
+</div>
+
+
+
+<button onclick="verificarRespuestas()">Listo</button>
+
+<button onclick="location.reload()">Reiniciar</button>
+
+<button onclick="location.href='index.html'">Atras</button>
+
+
+
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./service-worker.js')
+        .then(reg => console.log('Tabla lista para uso offline'))
+        .catch(err => console.error('Error configurando modo offline', err));
+    });
+  }
+</script>
+
+
+
+
+</body>
+
+
+
+<script>
+
+//tabla del 3
+
+function verificarRespuestas() {
+    // 1. Obtener los valores y guardarlos en un array para facilitar la revisión
+    let respuestasUsuario = [];
+    for (let i = 1; i <= 10; i++) {
+        let valor = parseInt(document.getElementById("respuesta" + i).value);
+        respuestasUsuario.push(valor);
+    }
+
+    let respuestasCorrectas = [3, 6, 9, 12, 15, 18, 21, 24, 27, 30];
+    
+    // 2. Variable de control: asumimos que todo está bien al principio
+    let todoCorrecto = true;
+
+    // 3. Revisar si hay algún error
+    for (let i = 0; i < respuestasCorrectas.length; i++) {
+        if (respuestasUsuario[i] !== respuestasCorrectas[i]) {
+            todoCorrecto = false; // Si uno está mal, ya no es correcto
+            break; // Dejamos de revisar para ahorrar tiempo
+        }
+    }
+
+    // 4. Mostrar el mensaje correspondiente
+    let cuadroAciertos = document.getElementById('verificar-aciertos');
+    let cuadroFallos = document.getElementById('verificar-fallos');
+
+    if (todoCorrecto) {
+        cuadroAciertos.style.display = 'flex';
+        setTimeout(() => {
+            cuadroAciertos.style.display = 'none';
+        }, 3500);
+
+       
+    } else {
+        cuadroFallos.style.display = 'flex';
+        setTimeout(() => {
+            cuadroFallos.style.display = 'none';
+        }, 3500);
+    }
+}
+
+
+</script>
+
+
+
+
+</html>

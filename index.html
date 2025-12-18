@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="multiplicacion.png" type="image/x-icon">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Butterfly+Kids&family=Dancing+Script:wght@600&family=Jost:ital,wght@0,100..900;1,100..900&family=Playwrite+NO:wght@100..400&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+  
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#000dff">
+
+  <title>Multi tablas</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Butterfly+Kids&family=Dancing+Script:wght@600&family=Jost:ital,wght@0,100..900;1,100..900&family=Playwrite+NO:wght@100..400&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+
+body{
+  background: linear-gradient(45deg, #03eaee, #000dff);
+  color: white;
+  text-align: center;
+  font-family:"Shantell Sans", cursive; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin: 2rem;
+  margin-bottom: 4rem;
+}
+
+#tablas{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+  background-color: white;
+  padding: 1rem 2rem 2rem 2rem;
+  border-radius: 15px;
+  box-shadow: 0 0 10px white;
+}
+
+button{
+
+  background: linear-gradient(45deg, #1c9799, #07f72f);
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family:"Shantell Sans", cursive; 
+  font-weight: 700;
+  transition: .2s;
+  box-shadow: 0 7px 0px  #0ae02d;
+  margin: .5rem;
+
+}
+
+button:active{
+  
+  color: white;
+  transition: .1s;
+  transform: scale(1.2);
+  transform: translateY(6px);
+  box-shadow: 0 0 0px  #00ff2a;
+}
+
+img{
+  width: 200px;
+  margin-top: 10px;
+}
+
+#titulo-tablas{
+  margin-bottom: 10px;
+  color: black;
+}
+
+
+</style>
+
+
+
+
+</head>
+<body >
+
+
+<h1>Bienvenido a multi tablas</h1>
+
+<div id="tablas">
+
+<img src="multiplicacion.png" alt="">
+
+
+
+<h2 id="titulo-tablas">Elige una tabla y empieza a aprender: </h2>
+
+
+
+
+<button id="tabla1" onclick="location.href='index2.html'">
+    Tabla del 1</button>
+
+<button id="tabla2" onclick="location.href='index3.html'">Tabla del 2</button>
+
+<button id="tabla3" onclick="location.href='index4.html'">Tabla del 3</button>
+
+<button id="tabla4" onclick="location.href='index5.html'">Tabla del 4</button>
+
+<button id="tabla5" onclick="location.href='index6.html'">Tabla del 5</button>
+
+<button id="tabla6" onclick="location.href='index7.html'">Tabla del 6</button>
+
+<button id="tabla7" onclick="location.href='index8.html'">Tabla del 7</button>
+
+<button id="tabla8" onclick="location.href='index9.html'">Tabla del 8</button>
+
+<button id="tabla9" onclick="location.href='index10.html'">Tabla del 9</button>
+
+<button id="tabla10" onclick="location.href='index11.html'">Tabla del 10</button>
+
+</div>
+
+
+
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./service-worker.js')
+        .then(reg => console.log('Tabla lista para uso offline'))
+        .catch(err => console.error('Error configurando modo offline', err));
+    });
+  }
+</script>
+
+
+
+</body>
+
+
+
+
+
+
+
+
+
+
+</html>
